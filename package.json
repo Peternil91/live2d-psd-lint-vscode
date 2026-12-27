@@ -1,0 +1,62 @@
+{
+  "name": "live2d-psd-lint",
+  "displayName": "Live2D PSD Layer Lint",
+  "description": "Offline Live2D Cubism PSD layer manifest linter: validate canonical 7-part groups, _L/_R anatomical symmetry pairs, naming hygiene, folder depth, and deterministic rig readiness score (0-100) from the VS Code Command Palette.",
+  "version": "0.1.0",
+  "publisher": "visualcraft-lab",
+  "author": {
+    "name": "sora",
+    "email": "hello@makevtuber.com"
+  },
+  "license": "MIT",
+  "homepage": "https://makevtuber.com/live2d-layer-splitter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Peternil91/live2d-psd-lint-vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Peternil91/live2d-psd-lint-vscode/issues"
+  },
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "live2d",
+    "vtuber",
+    "psd",
+    "rigging",
+    "cubism",
+    "layers",
+    "linter"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "live2dPsdLint.lintActiveManifest",
+        "title": "Live2D PSD Lint: Lint Active Layer Manifest JSON"
+      },
+      {
+        "command": "live2dPsdLint.checkSymmetry",
+        "title": "Live2D PSD Lint: Check _L / _R Layer Symmetry"
+      },
+      {
+        "command": "live2dPsdLint.validateLayerName",
+        "title": "Live2D PSD Lint: Validate Layer Name & Canonical Group"
+      },
+      {
+        "command": "live2dPsdLint.insertSampleManifest",
+        "title": "Live2D PSD Lint: Open Sample Layer Manifest JSON"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/live2d-psd-lint.test.js"
+  }
+}
